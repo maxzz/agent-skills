@@ -1,0 +1,24 @@
+---
+name: your-skill-name
+description: Briefly describe what this skill does and when an agent should use it.
+---
+
+# Your Skill Name
+
+## Purpose
+
+Explain the task this skill performs and its boundaries.
+
+## Instructions
+
+1. Inspect the relevant project context.
+2. Follow the project's conventions and constraints.
+3. Make only the changes required for the requested task.
+4. Validate the result.
+5. Summarize what was done and any remaining limitations.
+
+## References
+
+Link supporting material using paths relative to this skill directory, for example:
+
+- [Reference guide](references/REFERENCE.md)
